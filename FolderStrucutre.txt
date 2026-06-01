@@ -1,0 +1,29 @@
+expense-tracker/
+│
+├── client/                 (React App)
+│
+└── server/
+    │
+    ├── src/
+    │   │
+    │   ├── config/
+    │   │   └── db.js
+    │   │
+    │   ├── controllers/
+    │   │   └── transaction.controller.js
+    │   │
+    │   ├── models/
+    │   │   └── transaction.model.js
+    │   │
+    │   ├── routes/
+    │   │   └── transaction.routes.js
+    │   │
+    │   ├── middleware/
+    │   │
+    │   ├── app.js
+    │   │
+    │   └── server.js
+    │
+    ├── .env
+    ├── package.json
+    └── .gitignore
